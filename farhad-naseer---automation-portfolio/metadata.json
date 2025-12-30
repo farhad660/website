@@ -1,0 +1,9 @@
+
+{
+  "name": "Farhad Naseer - Automation Portfolio",
+  "description": "Professional business website for Farhad Naseer, an Automation Developer & Workflow Specialist, featuring a modern SaaS aesthetic, dark/light mode, and AI-powered service assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
